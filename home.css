@@ -1,0 +1,172 @@
+*{
+    margin: 0px;
+    padding:0px;
+    box-sizing: border-box;
+    /* overflow-y:hidden; */
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    color:rgb(7, 7, 7);
+    background-color: aliceblue;
+    height:20px;
+
+}
+.container{
+    display:flex;
+}
+   
+ul{
+    display:flex;
+    list-style: none;
+    gap:20px;
+
+}
+a{
+    text-decoration:none;
+}
+li:hover{
+    color:rgb(73, 155, 144);
+    background-color: rgb(132, 151, 235);
+}
+button:hover{
+    color:rgb(12, 17, 17);
+    background-color: antiquewhite;
+}
+
+/* main{
+    width:100vw;
+    height:500px;
+    background:linear-gradient(to right,rgb(192, 160, 165),rgb(199, 114, 128));
+ } */
+
+.center img{
+    height:400px;
+    width: 100vw;
+}
+.text{
+    top:40px;
+    left:50%
+}
+.services{
+    display:flex;
+    width:100%;
+    gap:20px;
+}
+.left{
+    /* width:50%; */
+    display:flex;
+    font-size:15px;
+    gap:10px;
+    /* overflow:hidden; */
+    text-align:center;
+    align-items: center;
+    
+}
+.booking{
+    /* margin-left:10px; */
+    height:100px;
+    width:200px;
+    position: relative;
+    color: black;
+    background-color: rgb(170, 223, 223);
+    align-items: center;
+    border:2px solid rgb(137, 137, 182);
+    
+    
+}
+.booking:hover{
+    transform: translatey(-30px);
+   
+}
+
+
+.booking img{
+    height:150px;
+    width:250px;
+    text-align: left;
+}
+.hos{
+    margin-left:10px;
+    height:100px;
+    width:200px;
+    position: relative;
+    color: black;
+    background-color:  rgb(124, 143, 207);
+    border:2px solid rgb(170, 223, 223);
+    
+    
+}
+.hos:hover{
+   transform: translatey(-30px);
+   
+}
+
+
+.specialities{
+    margin-left:10px;
+    height:100px;
+    width:200px;
+    position: relative;
+    color: black;
+    background-color: rgb(170, 223, 223);
+    border:2px solid rgb(170, 170, 226);
+    
+    
+
+}
+.specialities:hover{
+   transform: translatey(-30px);    
+}
+
+.doctor{
+    margin-left:10px;
+    height:100px;
+    width:200px;
+    position: relative;
+    color: black;
+    background-color: rgb(124, 143, 207);
+    border:2px solid  rgb(170, 223, 223);
+   
+    
+}
+.doctor:hover{
+    transform: translatey(-30px);
+   
+}
+
+.one{
+    display:flex;
+    gap: 10px;
+}
+.one div{
+    margin-left: 50px;
+}
+
+.right img{
+    height:150px;
+    width:150px;
+    border:2px solid rgb(170, 170, 226);
+}
+.right:hover{
+    transform: translatey(-30px);
+}
+
+.checkup img{
+    height:150px;
+    width:150px;
+    border:2px solid rgb(170, 170, 226);
+   
+}
+.checkup:hover{
+    transform: translatey(-30px);
+}
+
+
+footer{
+    background-color: black;
+    color: aliceblue;
+}
+a{
+    color: black;
+}
